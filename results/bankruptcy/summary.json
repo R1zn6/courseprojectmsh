@@ -1,0 +1,29 @@
+{
+  "dataset": "bankruptcy",
+  "n_features": 94,
+  "seed": 42,
+  "versions": {
+    "python": "3.14.4",
+    "sklearn": "1.9.1",
+    "imblearn": "0.14.2",
+    "pandas": "3.0.5",
+    "numpy": "2.5.3"
+  },
+  "n_train": 5455,
+  "n_test": 1364,
+  "thresholds_tuned": {
+    "LR baseline": 0.19632969429181882,
+    "LR + SMOTE": 0.9419875049832855,
+    "LR + class_weight": 0.9289880013206615,
+    "RF baseline": 0.19419523042317163,
+    "RF + SMOTE": 0.6149393464006472,
+    "RF + class_weight": 0.6339283450284445
+  },
+  "success_criterion": {
+    "delta_recall": 0.4772727272727273,
+    "delta_pr_auc": -0.03771935779430435,
+    "min_recall_gain": 0.05,
+    "max_pr_auc_drop": 0.02,
+    "met": false
+  }
+}

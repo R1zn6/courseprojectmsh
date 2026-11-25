@@ -1,0 +1,29 @@
+{
+  "dataset": "credit",
+  "n_features": 23,
+  "seed": 42,
+  "versions": {
+    "python": "3.14.4",
+    "sklearn": "1.9.1",
+    "imblearn": "0.14.2",
+    "pandas": "3.0.5",
+    "numpy": "2.5.3"
+  },
+  "n_train": 24000,
+  "n_test": 6000,
+  "thresholds_tuned": {
+    "LR baseline": 0.2902886369429697,
+    "LR + SMOTE": 0.6015795499928415,
+    "LR + class_weight": 0.5829370649060559,
+    "RF baseline": 0.2851327583409484,
+    "RF + SMOTE": 0.47238147158363564,
+    "RF + class_weight": 0.49511085962316204
+  },
+  "success_criterion": {
+    "delta_recall": 0.3790504898266767,
+    "delta_pr_auc": -0.0036029137101306064,
+    "min_recall_gain": 0.05,
+    "max_pr_auc_drop": 0.02,
+    "met": true
+  }
+}
